@@ -1,0 +1,68 @@
+{
+  "creator": {
+    "name": "Denis | deskculture",
+    "handle": "deskculture",
+    "bio": "Home office aesthetic · Setup talk | tech talk",
+    "email": "info.deskculture@gmail.com",
+    "source_linktree": "https://linktr.ee/deskculture"
+  },
+  "featured_offer": {
+    "title": "Chromabars Wallpaper Set",
+    "badge": "FREE",
+    "subtitle": "Minimalist desktop & mobile wallpapers",
+    "url": "https://deskculture.gumroad.com/l/chromabars"
+  },
+  "socials": [
+    { "platform": "Threads", "url": "https://www.threads.com/deskculture" },
+    { "platform": "Instagram", "url": "https://instagram.com/deskculture" },
+    { "platform": "TikTok", "url": "https://tiktok.com/@desk_culture" },
+    { "platform": "YouTube", "url": "https://www.youtube.com/@deskculture" }
+  ],
+  "collab_links": [
+    { "title": "DM me on Instagram", "url": "https://www.instagram.com/deskculture" },
+    { "title": "Or, drop me an email", "url": "mailto:info.deskculture@gmail.com" }
+  ],
+  "links": [
+    { "title": "Memo-log", "url": "https://maywood.global/products/memo-log", "group": "What's in my setup", "isAffiliate": false },
+    { "title": "Prestige Desk Shelf", "url": "https://maywood.global/products/prestige-desk-shelf", "group": "What's in my setup", "isAffiliate": false },
+    { "title": "Aluminium monitor stand", "url": "https://www.alibaba.com/product-detail/27inch-32inch-All-Aluminum-Alloy-Stand_1601356315726.html?spm=a2700.prosearch.normal_offer.d_image.691867afUWJCdv&selectedCarrierCode=SEMI_MANAGED_STANDARD%40%40STANDARD&priceId=6aa57b8bee694d55ab052b6c679f941b", "group": "What's in my setup", "isAffiliate": false },
+    { "title": "Hypace Wireless Gaming Mouse", "url": "https://www.lofree.co/products/hypace-wireless-gaming-mouse?variant=46810212892891", "group": "What's in my setup", "isAffiliate": false },
+    { "title": "NuPhy Mono Wrist Rest", "url": "https://www.amazon.de/nuphy-Mono-Wrist-Rest-Keyboard/dp/B0CCJH3RXD/ref=mp_s_a_1_11?crid=3P3G0H4PRQRDI&dib=eyJ2IjoiMSJ9.MsZLBTh1nFf41YfHtZ3ONF-Xe_UjvkJSDSeXElOd8aeMTvEQhIwSOEoXK2EKy-OmpK89gqfhV0mBYwGzbf-PpwOVqBJ8_9hAIQd-wh0AJHp-cuhmmKl0HYoG9GYGVRRXzgm2vw7LF06_apshp60iP8oQkikzZblgQjeyH2ukC3t7VAHsb2BhllKuqRzYHRXt.liSctIqo9Ikopj2hgtgmK00HzFFNTeD3uCA7DUpbP2k&dib_tag=se&keywords=nuphy+wrist&qid=1755451078&sprefix=nuphy+wrist%2Caps%2C159&sr=8-11", "group": "What's in my setup", "isAffiliate": false },
+    { "title": "Carpio 2.0 Wrist Rest", "url": "https://deltahub.io/en-eu/products/carpio-ergonomic-wrist-rest", "group": "What's in my setup", "isAffiliate": false },
+    { "title": "Quntis Monitor Light Bar", "url": "https://www.quntis.com/products/quntis-screenlinear-deluxe-pro-monitor-light-bar-20-1-asymmetric-led-screen-light-with-touch-radar-sensor-high-cri-eye-care-illumination-stepless-dimming-remote-control-built-in-battery-grey?_pos=1&_sid=e00765fa5&_ss=r", "group": "What's in my setup", "isAffiliate": false },
+    { "title": "MacBook Pro (M3 Pro)", "url": "https://www.apple.com/macbook-pro/", "group": "What's in my setup", "isAffiliate": false },
+    { "title": "LG UltraGear Monitor", "url": "https://www.lg.com/hk_en/monitors/gaming/27gp850-b/", "group": "What's in my setup", "isAffiliate": false },
+
+    { "title": "ZHIYUN FIVERAY M60 Ultra", "url": "https://geni.us/AMZ-M60U-IG-desk-XYX", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "Keychron Thunderbolt 5 Dock (14-in-1)", "url": "https://www.keychron.com/products/keychron-thunderbolt-5-dock-14-in-1?srsltid=AY6E963zOgHzyzKKDpJMEO3gJgKLwC5q3xWIHbcQI7m7oQo_v_uSlLaE", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "Arc Vault", "url": "https://arc.cc/deskculture", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "RingConn Gen3", "url": "https://bit.ly/3X313p2", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "Wavell 5 Signature", "url": "https://wavellaudio.com/products/wavell-5-signature", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "ZHIYUN Weebill 3E", "url": "https://geni.us/AMZ-WB3E-IG-desk-XYX", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "Hako Studio 302", "url": "https://www.finecoustic.com/products/hako-studio-302?srsltid=AYCX9vJyl3ULTkwLtNTwUGzFZPepNrf06oudN4PBKt1yWVLgQpl7nezX", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "SpeakON — AI Communicator for iPhone", "url": "https://dada.link/kggeO1", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "TORRAS Ostand Q3 Air (iPhone 18 Pro)", "url": "https://torraslife.com/products/ostand-q3-air-iphone-18-pro-cases", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "HOTO PixelDrive Cordless Screwdriver", "url": "https://hototools.com/products/hoto-pixeldrive-cordless-screwdriver?srsltid=AU7gw4WNpcPYuQwZmAVXZlmUO2LQxwQDITdb2ylew0SFyTbhVfqkkgJf", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "Grovemade Matte Studio Pad", "url": "https://grovemade.com/product/matte-studio-pad/?initial=1062", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "Lofree Flow 2 Low-Profile Keyboard", "url": "https://www.lofree.co/products/flow-2-84-low-profile-mechanical-keyboard?srsltid=AU7gw4WFy0M8SYwAJd2RmkyvdjSj_zhkDImJ64CC4PfPkNurb7pjemt6", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "Arc Pulse", "url": "https://arc.cc/deskculture", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "LiberNovo Omni Ergonomic Chair", "url": "https://eu.libernovo.com/products/libernovo-omni-dynamic-ergonomic-chair/?ref=deskculture", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "Nayo Smart Urban U9 Roll-top Backpack", "url": "https://nayosmart.com/products/urban-u9-roll-top-backpack?utm_medium=kol&utm_campaign=ins_IGdeskculture&utm_content=U9", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "HOTO SNAPBLOQ", "url": "https://hototools.com/collections/snapbloq", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "VITURE Pro 2", "url": "https://viture.us/deskculturePro2", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "Secretlab ATLAS", "url": "https://secretlab.co/?rfsn=9201893.92de890&utm_source=refersion&utm_medium=affiliate&utm_campaign=9201893.92de890", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "TORRAS Ostand Q3 Air (iPhone 16 Pro)", "url": "https://torraslife.com/products/ostand-q3-air-for-iphone-16-pro", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "Ascrono Premium MacBook Docking Station", "url": "https://ascrono.com/products/ascrono-macbook-docking-station?ref=DESKCULTURE", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "MOLUS X100 RGB COB Light", "url": "https://geni.us/X100RGB-deskculture", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "Rolling Square AirCard & AirNotch Trackers", "url": "https://rollingsquare.com/DESKCULTURE", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "NuPhy Air75 V3", "url": "https://nuphy.com/products/nuphy-air75-v3-page", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "KUXIU Powerbank S4", "url": "https://kuxiu.co/products/kuxiu-s4-power-bank", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "Orbitkey Desk Mat", "url": "https://www.orbitkey.com/collections/desk-mats/products/desk-mat", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "tomtoc Sling Bag", "url": "https://www.amazon.co.uk/dp/B0D479ZVP7?maas=maas_adg_6DAEBC1AA6440F397B7B86BA15ECAADC_afap_abs&ref_=aa_maas&tag=maas&th=1", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "Harber London Tech Dopp Kit", "url": "https://www.harberlondon.com/products/tech-dopp-kit", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "Majority D50X Speakers", "url": "https://majorityaudio.com/products/d50x/", "group": "Favourite collabs", "isAffiliate": false },
+    { "title": "NODO Lite MagSafe Holder Clamp", "url": "https://thingsdesigns.com/products/nodo-lite-magsafe?sca_ref=9959517.urbXgwkJOqkb9v", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "NODO MagSafe Phone Holder", "url": "https://thingsdesigns.com/products/nodo-magsafe-clamp?sca_ref=9959517.urbXgwkJOqkb9v", "group": "Favourite collabs", "isAffiliate": true },
+    { "title": "Desk Organization Trays Set (3)", "url": "https://thingsdesigns.com/products/tiles-set-of-3?sca_ref=9959517.urbXgwkJOqkb9v", "group": "Favourite collabs", "isAffiliate": true }
+  ]
+}
